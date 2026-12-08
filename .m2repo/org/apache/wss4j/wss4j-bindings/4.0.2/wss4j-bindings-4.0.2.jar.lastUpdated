@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Dec 08 15:44:27 WEST 2026
+https\://repository.jboss.org/.error=Could not transfer artifact org.apache.wss4j\:wss4j-bindings\:jar\:4.0.2 from/to B_jboss (https\://repository.jboss.org/)\: repository.jboss.org
+https\://repo1.maven.org/maven2/.error=Could not transfer artifact org.apache.wss4j\:wss4j-bindings\:jar\:4.0.2 from/to A_maven.central (https\://repo1.maven.org/maven2/)\: repo1.maven.org
+@default-central-https\://repo.maven.apache.org/maven2/.lastUpdated=1796741065925
+@default-B_jboss-https\://repository.jboss.org/.lastUpdated=1796741067434
+@default-A_maven.central-https\://repo1.maven.org/maven2/.lastUpdated=1796741066741
+https\://repo.maven.apache.org/maven2/.error=Could not transfer artifact org.apache.wss4j\:wss4j-bindings\:jar\:4.0.2 from/to central (https\://repo.maven.apache.org/maven2)\: No route to host\: connect

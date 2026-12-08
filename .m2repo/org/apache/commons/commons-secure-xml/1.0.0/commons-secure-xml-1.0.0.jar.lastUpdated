@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Dec 08 16:01:43 WEST 2026
+https\://repository.jboss.org/.error=Could not transfer artifact org.apache.commons\:commons-secure-xml\:jar\:1.0.0 from/to B_jboss (https\://repository.jboss.org/)\: repository.jboss.org
+https\://repo.maven.apache.org/maven2/.lastUpdated=1796742103316
+https\://repo1.maven.org/maven2/.error=Could not transfer artifact org.apache.commons\:commons-secure-xml\:jar\:1.0.0 from/to A_maven.central (https\://repo1.maven.org/maven2/)\: repo1.maven.org
+@default-B_jboss-https\://repository.jboss.org/.lastUpdated=1796741067457
+@default-A_maven.central-https\://repo1.maven.org/maven2/.lastUpdated=1796741066772
